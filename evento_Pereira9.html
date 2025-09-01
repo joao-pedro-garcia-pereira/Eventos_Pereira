@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        text-align: center;
+        background-color: rgb(203, 203, 240);
+    }
+    img{
+        width: 300px;
+        transition: transform 0.3s ease-in-out;
+    }
+    img:hover {
+        transform: scale(1.2);
+    }
+    button {
+        background-color: white;
+        color: black;
+    }
+    button:hover{
+        background-color: black;
+        color: white;
+    }
+</style>
+<body>
+   <button id="gato">Visualizar Gato</button>
+    <button id="cachorro" onclick="mostrarCachorro()">Visualizar cachorro</button>
+    <button id="passarinho" onclick="mostrarPassarinho()">Visualizar passarinho</button>
+    <p id="imagens"></p>
+
+
+
+    <script>
+        let gato = document.getElementById("gato");
+        let cachorro = document.getElementById("cachorro");
+        let passarinho = document.getElementById("passarinho");
+
+        gato.onclick = function() {
+            document.getElementById("imagens").innerHTML = "<img src='_img/cat.jpg'>"
+         }
+
+         cachorro.onclick = function() {
+            document.getElementById("imagens").innerHTML = "<img src='_img/dog.jpg'>"
+         }
+
+         passarinho.onclick = function() {
+            document.getElementById("imagens").innerHTML = "<img src='_img/passaro.jpg'>"
+         }
+
+
+    </script>
+    
+</body>
+</html>
